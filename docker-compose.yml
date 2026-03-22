@@ -1,0 +1,27 @@
+version: '3'
+
+services:
+  servidor1:
+    build: .
+    ports:
+      - "2221:22"
+
+  servidor2:
+    build: .
+    ports:
+      - "2222:22"
+
+  servidor3:
+    build: .
+    ports:
+      - "2223:22"
+
+  servidor4:
+    build: .
+    ports:
+      - "2224:22"
+
+  servidor5:
+    build: .
+    ports:
+      - "2225:22"
